@@ -15,7 +15,7 @@ Applied data science notebooks covering the full analyst workflow: cleaning mess
 
 ## ⭐ Featured project: did the new checkout page work?
 
-**Notebook:** [`SIRINCHA-WAMBURA_2317422.ipynb`](stats_foundations_tutorial.ipynb) · **Data:** [`shopsphere_ab_test.csv`](shopsphere_ab_test.csv) (10,000 users)
+**Notebook:** [`stats_foundations_tutorial.ipynb`](stats_foundations_tutorial.ipynb) · **Data:** [`shopsphere_ab_test.csv`](shopsphere_ab_test.csv) (10,000 users)
 
 **Business question.** An online retailer (ShopSphere) spent $40,000 redesigning its checkout page and ran a randomized 4-week A/B test. Leadership will roll it out only if the redesign lifts conversion by **at least 1.0 percentage point**. Should they ship it?
 
@@ -53,7 +53,7 @@ Applied data science notebooks covering the full analyst workflow: cleaning mess
 
 ## Statistics foundations
 
-**Notebook:** [`SIRINCHA_WAMBURA_2317422.ipynb`](ab_test_checkout_redesign.ipynb): from descriptive statistics to A/B testing
+**Notebook:** [`ab_test_checkout_redesign.ipynb`](ab_test_checkout_redesign.ipynb): from descriptive statistics to A/B testing
 
 - Descriptive stats and outlier detection (1.5 × IQR rule); when to report the median/IQR instead of the mean/SD
 - Probability distributions: Normal (68-95-99.7 rule), Binomial, Poisson, checked with Monte Carlo simulation
